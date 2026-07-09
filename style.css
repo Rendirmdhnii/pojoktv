@@ -1651,13 +1651,28 @@ button, input {
     display: none; /* Can be integrated inside mobile menu */
   }
   
+  .container {
+    padding: 0 0.75rem;
+  }
+
   /* Hero */
   .hero-main {
-    height: 320px;
+    height: auto;
+  }
+  
+  .hero-img {
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
   }
   
   .hero-title-main {
-    font-size: 1.5rem;
+    font-size: clamp(1.25rem, 5vw, 1.75rem);
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
   
   .hero-side-card {
