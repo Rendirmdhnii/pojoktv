@@ -1,0 +1,13 @@
+{
+  "name": "pojoktv.com",
+  "version": "1.0.0",
+  "description": "Portal Berita Nasional PojokTV",
+  "main": "index.html",
+  "scripts": {
+    "dev": "live-server"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}

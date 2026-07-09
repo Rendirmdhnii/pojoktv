@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rizza Ali Faizin Pimpin DPC PKB Sidoarjo Periode 2026-2031, Targetkan 18 Kursi di Pileg 2029 - PojokTV.com</title>
+  <meta name="description" content="Babak baru kepemimpinan Dewan Pimpinan Cabang (DPC) PKB Kabupaten Sidoarjo resmi dimulai di bawah komando Rizza Ali Faizin, menargetkan 18 kursi pada Pileg 2029.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- 1. Top Bar (Header Utilitas) -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-left">
+        <div class="top-bar-item" id="realtime-date">
+          <i class="fa-regular fa-calendar-days text-crimson"></i>
+          <span>Kamis, 9 Juli 2026</span>
+        </div>
+        <div class="top-bar-item" id="realtime-clock">
+          <i class="fa-regular fa-clock text-crimson"></i>
+          <span>22:40:11 WIB</span>
+        </div>
+        <div class="top-bar-item" id="weather-info">
+          <i class="fa-solid fa-cloud-sun text-crimson"></i>
+          <span>Jakarta, 29°C (Cerah Berawan)</span>
+        </div>
+      </div>
+      
+      <div class="top-bar-right">
+        <div class="trending-tags">
+          <span class="trending-label"><i class="fa-solid fa-fire"></i> Trending:</span>
+          <div class="trending-list">
+            <a href="#">#Pemilu2026</a>
+            <a href="#">#KriminalHariIni</a>
+            <a href="#">#RupiahMenguat</a>
+            <a href="#">#TimnasDay</a>
+          </div>
+        </div>
+        
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Header Utama & Navigasi (Sticky) -->
+  <header class="main-header">
+    <div class="container">
+      <div class="header-main-bar">
+        <!-- Logo -->
+        <a href="index.html" class="logo" id="main-logo">
+          PojokTV<span>.com</span>
+        </a>
+
+        <!-- Menu Navigasi Utama -->
+        <nav class="main-nav" id="main-navigation">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Berita Utama</a></li>
+            <li><a href="#" class="nav-link">Kriminal</a></li>
+            <li><a href="#" class="nav-link active">Politik</a></li>
+            <li><a href="#" class="nav-link">Dunia</a></li>
+            <li><a href="#" class="nav-link">Otomotif</a></li>
+            <li><a href="#" class="nav-link">Olahraga</a></li>
+            <li><a href="#" class="nav-link">Hiburan</a></li>
+            <li><a href="#" class="nav-link">Pojok Video</a></li>
+          </ul>
+        </nav>
+
+        <!-- Sisi Kanan: Search & Live TV -->
+        <div class="header-actions">
+          <div class="search-box">
+            <input type="text" class="search-input" id="search-bar" placeholder="Cari berita...">
+            <button class="search-btn" aria-label="Cari"><i class="fa-solid fa-magnifying-glass"></i></button>
+          </div>
+          
+          <button class="live-tv-btn" id="live-tv-trigger">
+            <span class="live-dot"></span>
+            <span>LIVE TV</span>
+          </button>
+          
+          <!-- Hamburger Menu for Mobile -->
+          <div class="mobile-toggle" id="mobile-menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Ticker Berita (Breaking News) -->
+    <div class="ticker-bar">
+      <div class="ticker-label">
+        <i class="fa-solid fa-triangle-exclamation"></i> BREAKING NEWS
+      </div>
+      <div class="ticker-content">
+        <div class="ticker-track" id="breaking-ticker">
+          <div class="ticker-item"><span class="ticker-bullet">•</span> Gunung Merapi Kembali Muntahkan Awan Panas Guguran Sejauh 1,5 Kilometer ke Arah Barat Daya. Masyarakat Diminta Waspada.</div>
+          <div class="ticker-item"><span class="ticker-bullet">•</span> KPK Gelar Operasi Tangkap Tangan di Wilayah Jabodetabek, Lima Orang Pejabat Daerah Resmi Diamankan.</div>
+          <div class="ticker-item"><span class="ticker-bullet">•</span> Nilai Tukar Rupiah Terus Menguat Terhadap Dolar AS Pagi Ini Menembus Rp15.200 per Dolar.</div>
+          <div class="ticker-item"><span class="ticker-bullet">•</span> Persiapan Laga Semifinal Piala Asia U-23: Timnas Indonesia Bersiap Hadapi Arab Saudi Malam Ini.</div>
+          <!-- Repeat for smooth loop marquee -->
+          <div class="ticker-item"><span class="ticker-bullet">•</span> Gunung Merapi Kembali Muntahkan Awan Panas Guguran Sejauh 1,5 Kilometer ke Arah Barat Daya. Masyarakat Diminta Waspada.</div>
+          <div class="ticker-item"><span class="ticker-bullet">•</span> KPK Gelar Operasi Tangkap Tangan di Wilayah Jabodetabek, Lima Orang Pejabat Daerah Resmi Diamankan.</div>
+          <div class="ticker-item"><span class="ticker-bullet">•</span> Nilai Tukar Rupiah Terus Menguat Terhadap Dolar AS Pagi Ini Menembus Rp15.200 per Dolar.</div>
+          <div class="ticker-item"><span class="ticker-bullet">•</span> Persiapan Laga Semifinal Piala Asia U-23: Timnas Indonesia Bersiap Hadapi Arab Saudi Malam Ini.</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Wrapper -->
+  <main class="main-wrapper">
+    <div class="container">
+      
+      <!-- Breadcrumbs -->
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="index.html">Beranda</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <a href="#">Politik</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <span class="current">Sidoarjo</span>
+      </nav>
+
+      <!-- Content Grid Layout -->
+      <div class="content-grid">
+        
+        <!-- Left Column: Article Body (70%) -->
+        <article class="content-left">
+          
+          <!-- Article Header -->
+          <div class="article-header">
+            <h1 class="article-headline">Rizza Ali Faizin Pimpin DPC PKB Sidoarjo Periode 2026-2031, Targetkan 18 Kursi di Pileg 2029</h1>
+            
+            <div class="article-meta-row">
+              <div class="article-author-info">
+                <div class="author-avatar">MP</div>
+                <div class="author-details">
+                  <span class="author-name">Mujianto Primadi / pojoktv.com</span>
+                  <span class="article-date"><i class="fa-regular fa-clock"></i> Rabu, 8 Juli 2026 | 19:30 WIB</span>
+                </div>
+              </div>
+              
+              <div class="article-share-buttons">
+                <span class="share-label">Bagikan:</span>
+                <a href="#" class="share-btn-item wa" title="Bagikan ke WhatsApp" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#" class="share-btn-item fb" title="Bagikan ke Facebook" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="share-btn-item x" title="Bagikan ke X" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Featured Image -->
+          <div class="featured-image-container">
+            <img src="gusriza.jpeg" alt="Pengesahan pengurus baru DPC PKB Sidoarjo" class="featured-img">
+            <div class="featured-caption">
+              <i class="fa-solid fa-camera"></i> Suasana pengesahan pengurus baru DPC PKB Sidoarjo periode 2026-2031.
+            </div>
+          </div>
+
+          <!-- Article Content -->
+          <div class="article-body-text">
+            <p>
+              Babak baru kepemimpinan Dewan Pimpinan Cabang (DPC) Partai Kebangkitan Bangsa (PKB) Kabupaten Sidoarjo resmi dimulai. Di bawah komando Ketua Tanfidz baru, Rizza Ali Faizin, jajaran pengurus periode 2026–2031 resmi disahkan dan menggelar acara serah terima amanat dari kepengurusan lama di Kantor DPC PKB Sidoarjo, Selasa malam.
+            </p>
+            
+            <p>
+              Dalam struktur kepengurusan baru ini, posisi sakral Ketua Dewan Syuro dijabat oleh KH Nur Cholis Misbah. Sementara posisi Ketua Mustasyar dipercayakan kepada KH M Atho’illah. Untuk jajaran teras Tanfidz, Gus Rizza didampingi oleh Ibnu Azzar Firdaus sebagai Sekretaris dan H Usman sebagai Bendahara.
+            </p>
+            
+            <p>
+              Dengan formasi segar ini, PKB Sidoarjo langsung tancap gas memasang target tinggi. Rizza Ali Faizin menegaskan optimismenya untuk mendongkrak perolehan kursi di DPRD Kabupaten Sidoarjo pada Pemilihan Legislatif (Pileg) 2029 mendatang.
+            </p>
+
+            <blockquote class="article-quote">
+              <p>"Dengan semangat baru dan kekuatan yang baru, sangat optimis 2029 kursi PKB Kabupaten Sidoarjo akan naik dari 15 menjadi 18 kursi di DPRD, serta merebut kembali posisi Bupati."</p>
+              <span class="quote-author">Gus Rizza, Ketua Tanfidz DPC PKB Sidoarjo</span>
+            </blockquote>
+
+            <p>
+              Sementara itu, untuk memperluas dukungan dari kelompok pemilih baru, terutama generasi muda, DPC PKB Sidoarjo menerapkan strategi inklusif. Hal ini dibuktikan dengan porsi 35 persen kepengurusan yang kini diisi oleh Gen Z dan kaum milenial.
+            </p>
+          </div>
+
+        </article>
+
+        <!-- Right Column: Sidebar (30%) -->
+        <aside class="sidebar-wrapper">
+          <div class="sidebar-sticky">
+            
+            <!-- Widget: Berita Politik Lainnya -->
+            <div class="sidebar-widget" id="politics-widget">
+              <div class="section-header">
+                <h2 class="section-title">Politik Lainnya</h2>
+              </div>
+              <div class="related-politics-list">
+                <!-- Item 1 -->
+                <div class="related-politics-item">
+                  <div class="related-politics-img-wrapper">
+                    <svg class="related-politics-img" viewBox="0 0 80 60" xmlns="http://www.w3.org/2000/svg">
+                      <rect width="80" height="60" fill="#1E293B"/>
+                      <circle cx="40" cy="30" r="10" fill="none" stroke="#D32F2F" stroke-width="2"/>
+                    </svg>
+                  </div>
+                  <div class="related-politics-content">
+                    <h4 class="related-politics-title">
+                      <a href="#">Peta Kekuatan Koalisi Menjelang Pemilihan Kepala Daerah Jatim 2026</a>
+                    </h4>
+                    <span class="related-politics-meta">4 Jam Lalu</span>
+                  </div>
+                </div>
+                
+                <!-- Item 2 -->
+                <div class="related-politics-item">
+                  <div class="related-politics-img-wrapper">
+                    <svg class="related-politics-img" viewBox="0 0 80 60" xmlns="http://www.w3.org/2000/svg">
+                      <rect width="80" height="60" fill="#0F172A"/>
+                      <path d="M 20 40 L 40 20 L 60 40 Z" fill="none" stroke="#94A3B8" stroke-width="2"/>
+                    </svg>
+                  </div>
+                  <div class="related-politics-content">
+                    <h4 class="related-politics-title">
+                      <a href="#">Rapat Pleno KPU Bahas Pemutakhiran Data Pemilih Tetap di Sidoarjo</a>
+                    </h4>
+                    <span class="related-politics-meta">1 Hari Lalu</span>
+                  </div>
+                </div>
+                
+                <!-- Item 3 -->
+                <div class="related-politics-item">
+                  <div class="related-politics-img-wrapper">
+                    <svg class="related-politics-img" viewBox="0 0 80 60" xmlns="http://www.w3.org/2000/svg">
+                      <rect width="80" height="60" fill="#334155"/>
+                      <rect x="25" y="20" width="30" height="20" fill="rgba(255,255,255,0.05)" stroke="#D32F2F" stroke-width="1"/>
+                    </svg>
+                  </div>
+                  <div class="related-politics-content">
+                    <h4 class="related-politics-title">
+                      <a href="#">DPRD Sidoarjo Rampungkan Pembahasan Raperda Ketertiban Umum</a>
+                    </h4>
+                    <span class="related-politics-meta">2 Hari Lalu</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Widget: Trending Hari Ini -->
+            <div class="sidebar-widget" id="trending-widget">
+              <div class="section-header">
+                <h2 class="section-title">Trending Hari Ini</h2>
+              </div>
+              <ul class="popular-list">
+                <li class="popular-item">
+                  <span class="popular-number">01</span>
+                  <div class="popular-content">
+                    <h4 class="popular-title">
+                      <a href="#">Viral! Detik-detik Aksi Polantas Selamatkan Balita Hanyut Saat Banjir Bandang</a>
+                    </h4>
+                  </div>
+                </li>
+                <li class="popular-item">
+                  <span class="popular-number">02</span>
+                  <div class="popular-content">
+                    <h4 class="popular-title">
+                      <a href="#">Harga Logam Mulia Meroket Tajam Tembus Rekor Tertinggi Sepanjang Sejarah</a>
+                    </h4>
+                  </div>
+                </li>
+                <li class="popular-item">
+                  <span class="popular-number">03</span>
+                  <div class="popular-content">
+                    <h4 class="popular-title">
+                      <a href="#">Jadwal Lengkap Putaran Final Kualifikasi Piala Dunia Zona Asia Minggu Ini</a>
+                    </h4>
+                  </div>
+                </li>
+                <li class="popular-item">
+                  <span class="popular-number">04</span>
+                  <div class="popular-content">
+                    <h4 class="popular-title">
+                      <a href="#">Panduan Kesehatan: Mengatasi Gejala Varian Flu Singapura Pada Anak</a>
+                    </h4>
+                  </div>
+                </li>
+                <li class="popular-item">
+                  <span class="popular-number">05</span>
+                  <div class="popular-content">
+                    <h4 class="popular-title">
+                      <a href="#">Berburu Kuliner Legendaris Khas Keraton Yogyakarta yang Wajib Dicoba</a>
+                    </h4>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+        </aside>
+
+      </div>
+      
+    </div>
+  </main>
+
+  <!-- 6. Footer (Gelap) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Kolom 1: Logo & Tentang -->
+        <div class="footer-col">
+          <div class="footer-about-logo">
+            PojokTV<span>.com</span>
+          </div>
+          <p class="footer-about-text">
+            PojokTV.com adalah bagian dari jaringan televisi berita digital nasional terkemuka yang berdedikasi menghadirkan jurnalisme berwibawa, independen, tajam, dan tercepat dari seluruh penjuru nusantara.
+          </p>
+          <div class="social-icons" style="margin-top: 0.5rem;">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <!-- Kolom 2: Peta Situs/Kategori -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Kategori</h4>
+          <div class="footer-links">
+            <a href="index.html">Berita Utama</a>
+            <a href="#">Kriminal</a>
+            <a href="#">Politik</a>
+            <a href="#">Dunia</a>
+            <a href="#">Otomotif</a>
+            <a href="#">Pojok Video</a>
+          </div>
+        </div>
+        
+        <!-- Kolom 3: Redaksi & Kontak -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Hubungi Kami</h4>
+          <div class="footer-links">
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Gedung Pojok Media Utama Lantai 5, Kav. 12-14, Jl. Jenderal Sudirman, Jakarta Selatan, 12190</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-phone"></i>
+              <span>(021) 555-8989</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-envelope"></i>
+              <span>redaksi@pojoktv.com</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Kolom 4: Newsletter -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Langganan</h4>
+          <p class="footer-about-text" style="color: #94A3B8;">
+            Dapatkan rangkuman berita terpopuler harian langsung di kotak masuk email Anda secara gratis.
+          </p>
+          <form class="newsletter-form" id="newsletter-subscription" onsubmit="event.preventDefault();">
+            <input type="email" class="newsletter-input" id="newsletter-email" placeholder="Alamat Email Anda" required>
+            <button type="submit" class="newsletter-btn" id="newsletter-submit-btn">Berlangganan</button>
+            <span class="newsletter-feedback" id="newsletter-msg">Terima kasih! Anda berhasil terdaftar.</span>
+          </form>
+        </div>
+      </div>
+      
+      <!-- Footer Paling Bawah -->
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          &copy; 2026 pojoktv.com. Jaringan Berita Nasional Terpercaya. Hak Cipta Dilindungi Undang-Undang.
+        </div>
+        <div class="footer-bottom-links">
+          <a href="#">Tentang Kami</a>
+          <a href="#">Pedoman Media Siber</a>
+          <a href="#">Kebijakan Privasi</a>
+          <a href="#">Ketentuan Layanan</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Logic Script -->
+  <script src="app.js"></script>
+</body>
+</html>

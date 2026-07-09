@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PojokTV.com - Portal Berita Nasional Terpercaya & Tercepat</title>
+  <meta name="description" content="PojokTV.com menyajikan berita terkini, kriminal, politik, dunia, otomotif, olahraga, hiburan, dan video berita eksklusif nasional terpercaya secara cepat dan akurat.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- 1. Top Bar (Header Utilitas) -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-left">
+        <div class="top-bar-item" id="realtime-date">
+          <i class="fa-regular fa-calendar-days text-crimson"></i>
+          <span>Kamis, 9 Juli 2026</span>
+        </div>
+        <div class="top-bar-item" id="realtime-clock">
+          <i class="fa-regular fa-clock text-crimson"></i>
+          <span>22:40:11 WIB</span>
+        </div>
+        <div class="top-bar-item" id="weather-info">
+          <i class="fa-solid fa-cloud-sun text-crimson"></i>
+          <span>Surabaya, 30°C (Cerah)</span>
+        </div>
+      </div>
+      
+      <div class="top-bar-right">
+        <div class="trending-tags">
+          <span class="trending-label">🔴 TRENDING:</span>
+          <div class="trending-list">
+            <a href="#">#Pemilu2026</a>
+            <a href="#">#KriminalHariIni</a>
+            <a href="#">#RupiahMenguat</a>
+            <a href="#">#TimnasDay</a>
+          </div>
+        </div>
+        
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Main Header & Navigation (Sticky) -->
+  <header class="main-header">
+    <div class="container">
+      <div class="header-main-bar">
+        <!-- Logo -->
+        <a href="index.html" class="logo" id="main-logo">
+          Pojok<span>TV.com</span>
+        </a>
+
+        <!-- Menu Navigasi Utama -->
+        <nav class="main-nav" id="main-navigation">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link active">Berita Utama</a></li>
+            <li><a href="#kriminal-section" class="nav-link">Kriminal</a></li>
+            <li><a href="#" class="nav-link">Politik</a></li>
+            <li><a href="#" class="nav-link">Dunia</a></li>
+            <li><a href="#" class="nav-link">Otomotif</a></li>
+            <li><a href="#" class="nav-link">Olahraga</a></li>
+            <li><a href="#" class="nav-link">Hiburan</a></li>
+            <li><a href="#video-section" class="nav-link">Pojok Video</a></li>
+          </ul>
+        </nav>
+
+        <!-- Sisi Kanan: Search & Live TV -->
+        <div class="header-actions">
+          <div class="search-box">
+            <input type="text" class="search-input" id="search-bar" placeholder="Cari berita...">
+            <button class="search-btn" aria-label="Cari"><i class="fa-solid fa-magnifying-glass"></i></button>
+          </div>
+          
+          <button class="live-tv-btn" id="live-tv-trigger">
+            <span class="live-dot"></span>
+            <span>🔴 LIVE TV</span>
+          </button>
+          
+          <!-- Hamburger Menu for Mobile -->
+          <div class="mobile-toggle" id="mobile-menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Breaking News Ticker -->
+    <div class="ticker-bar">
+      <div class="ticker-label">
+        ⚠️ BREAKING NEWS
+      </div>
+      <div class="ticker-content">
+        <div class="ticker-track" id="breaking-ticker">
+          <div class="ticker-item"><span class="ticker-bullet">•</span> Gunung Merapi Kembali Muntahkan Awan Panas Guguran Sejauh 1,5 Kilometer ke Arah Barat Daya. Masyarakat Diminta Waspada.</div>
+          <div class="ticker-item"><span class="ticker-bullet">•</span> KPK Gelar Operasi Tangkap Tangan di Wilayah Jabodetabek, Lima Orang Pejabat Daerah Resmi Diamankan.</div>
+          <div class="ticker-item"><span class="ticker-bullet">•</span> Nilai Tukar Rupiah Terus Menguat Terhadap Dolar AS Pagi Ini Menembus Rp15.200 per Dolar.</div>
+          <div class="ticker-item"><span class="ticker-bullet">•</span> Persiapan Laga Semifinal Piala Asia U-23: Timnas Indonesia Bersiap Hadapi Arab Saudi Malam Ini.</div>
+          <!-- Repeat for marquee loop -->
+          <div class="ticker-item"><span class="ticker-bullet">•</span> Gunung Merapi Kembali Muntahkan Awan Panas Guguran Sejauh 1,5 Kilometer ke Arah Barat Daya. Masyarakat Diminta Waspada.</div>
+          <div class="ticker-item"><span class="ticker-bullet">•</span> KPK Gelar Operasi Tangkap Tangan di Wilayah Jabodetabek, Lima Orang Pejabat Daerah Resmi Diamankan.</div>
+          <div class="ticker-item"><span class="ticker-bullet">•</span> Nilai Tukar Rupiah Terus Menguat Terhadap Dolar AS Pagi Ini Menembus Rp15.200 per Dolar.</div>
+          <div class="ticker-item"><span class="ticker-bullet">•</span> Persiapan Laga Semifinal Piala Asia U-23: Timnas Indonesia Bersiap Hadapi Arab Saudi Malam Ini.</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Wrapper -->
+  <main class="main-wrapper">
+    <div class="container">
+      
+      <!-- 3. Hero Section (Grid Berita Utama Asimetris) -->
+      <section class="hero-section">
+        <div class="hero-grid">
+          <!-- Berita Sorotan Utama (Kiri, 65%) -->
+          <div class="hero-main">
+            <div class="hero-card">
+                <img src="gusrizal.jpeg" alt="Rizza Ali Faizin Pimpin DPC PKB Sidoarjo" class="hero-img">
+              <div class="gradient-overlay">
+                <span class="tag-badge">Politik</span>
+                <h1 class="hero-title-main">
+                  <a href="detail.html">Rizza Ali Faizin Pimpin DPC PKB Sidoarjo Periode 2026-2031, Targetkan 18 Kursi di Pileg 2029</a>
+                </h1>
+                <div class="hero-meta">
+                  <span><i class="fa-regular fa-user"></i> Redaksi PojokTV</span>
+                  <span>•</span>
+                  <span><i class="fa-regular fa-clock"></i> 10 Menit yang Lalu</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Berita Pendamping (Kanan, 35% - 4 Stacked Cards) -->
+          <div class="hero-side" style="gap: 0.75rem;">
+            <!-- Card 1 -->
+            <div class="hero-side-card" style="height: 120px;">
+              <div class="side-img-wrapper">
+                <svg class="side-img" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="300" height="200" fill="#1E293B"/>
+                  <rect x="10" y="10" width="40" height="15" fill="#D32F2F"/>
+                  <rect x="250" y="10" width="40" height="15" fill="#3B82F6"/>
+                  <circle cx="150" cy="100" r="30" fill="none" stroke="#D32F2F" stroke-dasharray="5 5" stroke-width="2"/>
+                </svg>
+              </div>
+              <div class="side-content" style="padding: 0.5rem 0.75rem;">
+                <div>
+                  <div class="category-row">
+                    <span class="side-category">Kriminal</span>
+                  </div>
+                  <h2 class="side-title" style="font-size: 0.95rem; -webkit-line-clamp: 2; line-clamp: 2;">
+                    <a href="#">Sindikat Curanmor Mewah Lintas Provinsi Diringkus Polisi di Surabaya</a>
+                  </h2>
+                </div>
+                <div class="side-meta">
+                  <span>35 Menit Lalu</span>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Card 2 -->
+            <div class="hero-side-card" style="height: 120px;">
+              <div class="side-img-wrapper">
+                <svg class="side-img" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="300" height="200" fill="#0F172A"/>
+                  <circle cx="150" cy="100" r="50" fill="none" stroke="rgba(255, 255, 255, 0.15)" stroke-width="2"/>
+                </svg>
+              </div>
+              <div class="side-content" style="padding: 0.5rem 0.75rem;">
+                <div>
+                  <div class="category-row">
+                    <span class="side-category">Dunia</span>
+                  </div>
+                  <h3 class="side-title" style="font-size: 0.95rem; -webkit-line-clamp: 2; line-clamp: 2;">
+                    <a href="#">KTT Perubahan Iklim PBB Resmi Dibuka, 120 Negara Bahas Emisi</a>
+                  </h3>
+                </div>
+                <div class="side-meta">
+                  <span>1 Jam Lalu</span>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Card 3 -->
+            <div class="hero-side-card" style="height: 120px;">
+              <div class="side-img-wrapper">
+                <svg class="side-img" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="300" height="200" fill="#334155"/>
+                  <circle cx="90" cy="140" r="20" fill="#0F172A"/>
+                  <circle cx="210" cy="140" r="20" fill="#0F172A"/>
+                </svg>
+              </div>
+              <div class="side-content" style="padding: 0.5rem 0.75rem;">
+                <div>
+                  <div class="category-row">
+                    <span class="side-category">Otomotif</span>
+                  </div>
+                  <h3 class="side-title" style="font-size: 0.95rem; -webkit-line-clamp: 2; line-clamp: 2;">
+                    <a href="#">Review Lengkap SUV Listrik Nasional Dengan Jarak Tempuh Ekstra Jauh</a>
+                  </h3>
+                </div>
+                <div class="side-meta">
+                  <span>2 Jam Lalu</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="hero-side-card" style="height: 120px;">
+              <div class="side-img-wrapper">
+                <svg class="side-img" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="300" height="200" fill="#1e1b4b"/>
+                  <polygon points="150,50 200,150 100,150" fill="rgba(255,255,255,0.05)" stroke="#38BDF8" stroke-width="2"/>
+                </svg>
+              </div>
+              <div class="side-content" style="padding: 0.5rem 0.75rem;">
+                <div>
+                  <div class="category-row">
+                    <span class="side-category">Nasional</span>
+                  </div>
+                  <h3 class="side-title" style="font-size: 0.95rem; -webkit-line-clamp: 2; line-clamp: 2;">
+                    <a href="#">Pemerintah Resmikan Proyek Infrastruktur Tol Baru Penghubung Jatim-Jateng</a>
+                  </h3>
+                </div>
+                <div class="side-meta">
+                  <span>3 Jam Lalu</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Section Konten (Bawah Hero) -->
+      
+      <!-- Seksi 1: Kriminal Hari Ini (Grid 4 Kartu) -->
+      <section class="kriminal-section" id="kriminal-section" style="margin-bottom: 3rem;">
+        <div class="section-header">
+          <h2 class="section-title crimson-title">Kriminal Hari Ini</h2>
+          <a href="#" class="section-link">Indeks Kriminal <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+        
+        <div class="kriminal-grid">
+          <!-- Card 1 -->
+          <article class="politik-card">
+            <div class="politik-img-wrapper">
+              <svg class="politik-img" viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg">
+                <rect width="300" height="160" fill="#0F172A"/>
+                <path d="M 0 110 L 300 140 L 300 150 L 0 120 Z" fill="#EAB308"/>
+                <circle cx="120" cy="80" r="20" fill="none" stroke="#64748B" stroke-width="3"/>
+                <circle cx="180" cy="80" r="20" fill="none" stroke="#64748B" stroke-width="3"/>
+              </svg>
+            </div>
+            <div class="politik-content">
+              <span class="crimson-tag" style="margin-bottom: 0.5rem; display: block;">KRIMINAL</span>
+              <h3 class="politik-title" style="font-size: 1.05rem; line-height: 1.35;">
+                <a href="#">Polda Jatim Ringkus Bandar Judi Online Terbesar Lintas Negara di Surabaya</a>
+              </h3>
+              <div class="politik-meta">
+                <span>1 Jam Lalu</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="politik-card">
+            <div class="politik-img-wrapper">
+              <svg class="politik-img" viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg">
+                <rect width="300" height="160" fill="#1E293B"/>
+                <rect x="50" y="40" width="200" height="10" rx="3" fill="#D32F2F" opacity="0.6"/>
+                <rect x="50" y="60" width="200" height="10" rx="3" fill="#475569"/>
+                <rect x="50" y="80" width="140" height="10" rx="3" fill="#475569"/>
+              </svg>
+            </div>
+            <div class="politik-content">
+              <span class="crimson-tag" style="margin-bottom: 0.5rem; display: block;">KRIMINAL</span>
+              <h3 class="politik-title" style="font-size: 1.05rem; line-height: 1.35;">
+                <a href="#">Polisi Telusuri Aliran Dana Korban Penipuan Berkedok Investasi Emas</a>
+              </h3>
+              <div class="politik-meta">
+                <span>3 Jam Lalu</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="politik-card">
+            <div class="politik-img-wrapper">
+              <svg class="politik-img" viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg">
+                <rect width="300" height="160" fill="#334155"/>
+                <circle cx="150" cy="80" r="30" fill="none" stroke="#EF4444" stroke-width="3"/>
+                <path d="M 150 65 L 150 95 M 135 80 L 165 80" stroke="#EF4444" stroke-width="3"/>
+              </svg>
+            </div>
+            <div class="politik-content">
+              <span class="crimson-tag" style="margin-bottom: 0.5rem; display: block;">KRIMINAL</span>
+              <h3 class="politik-title" style="font-size: 1.05rem; line-height: 1.35;">
+                <a href="#">Aksi Curanmor Bersenjata Tajam di Waru Berhasil Digagalkan Warga</a>
+              </h3>
+              <div class="politik-meta">
+                <span>5 Jam Lalu</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="politik-card">
+            <div class="politik-img-wrapper">
+              <svg class="politik-img" viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg">
+                <rect width="300" height="160" fill="#1e1b4b"/>
+                <rect x="80" y="30" width="140" height="90" rx="4" fill="#312E81" stroke="#4338CA" stroke-width="2"/>
+                <text x="150" y="80" fill="#EF4444" font-weight="bold" font-size="24" text-anchor="middle">!</text>
+              </svg>
+            </div>
+            <div class="politik-content">
+              <span class="crimson-tag" style="margin-bottom: 0.5rem; display: block;">KRIMINAL</span>
+              <h3 class="politik-title" style="font-size: 1.05rem; line-height: 1.35;">
+                <a href="#">Kejaksaan Negeri Sidoarjo Tahan Tersangka Penggelapan Aset Daerah</a>
+              </h3>
+              <div class="politik-meta">
+                <span>8 Jam Lalu</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Seksi 2: Pojok Video (Carousel Slider Horizontal - Mode Gelap) -->
+    <section class="video-section" id="video-section" style="margin-bottom: 3rem;">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title"><i class="fa-solid fa-circle-play text-crimson"></i> Pojok Video</h2>
+          <!-- Carousel Arrows -->
+          <div class="editor-controls" style="margin-top: 0;">
+            <button class="carousel-arrow" id="video-prev" aria-label="Sebelumnya"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="carousel-arrow" id="video-next" aria-label="Selanjutnya"><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+        </div>
+        
+        <div class="video-carousel-wrapper">
+          <div class="video-carousel-inner" id="video-carousel-track">
+            
+            <!-- Video Card 1 -->
+            <div class="video-carousel-card">
+              <div class="video-thumb-container">
+                <svg class="video-thumb-img-new" viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="200" height="120" fill="#020617"/>
+                  <text x="100" y="65" fill="#EF4444" font-family="Oswald" font-size="14" text-anchor="middle" font-weight="bold">STUDIO 1 LIVE</text>
+                </svg>
+                <div class="video-play-center-btn">
+                  <i class="fa-solid fa-play"></i>
+                </div>
+              </div>
+              <div class="video-carousel-info">
+                <h4 class="video-carousel-title">LIVE: Detik-detik Pengesahan Pengurus Baru DPC PKB Sidoarjo</h4>
+                <span class="video-carousel-meta"><i class="fa-solid fa-tower-broadcast text-crimson"></i> LIVE TV</span>
+              </div>
+            </div>
+
+            <!-- Video Card 2 -->
+            <div class="video-carousel-card">
+              <div class="video-thumb-container">
+                <svg class="video-thumb-img-new" viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="200" height="120" fill="#0b132b"/>
+                  <circle cx="100" cy="60" r="20" fill="#1e293b"/>
+                </svg>
+                <div class="video-play-center-btn">
+                  <i class="fa-solid fa-play"></i>
+                </div>
+              </div>
+              <div class="video-carousel-info">
+                <h4 class="video-carousel-title">Eksklusif: Wawancara Khusus Gus Rizza Terkait Porsi Milenial</h4>
+                <span class="video-carousel-meta"><i class="fa-regular fa-clock"></i> Durasi 12:45</span>
+              </div>
+            </div>
+
+            <!-- Video Card 3 -->
+            <div class="video-carousel-card">
+              <div class="video-thumb-container">
+                <svg class="video-thumb-img-new" viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="200" height="120" fill="#1F1A3A"/>
+                  <rect x="50" y="30" width="100" height="60" fill="#2D2A4A"/>
+                </svg>
+                <div class="video-play-center-btn">
+                  <i class="fa-solid fa-play"></i>
+                </div>
+              </div>
+              <div class="video-carousel-info">
+                <h4 class="video-carousel-title">Kilas Balik Sejarah Politik PKB di Kabupaten Sidoarjo</h4>
+                <span class="video-carousel-meta"><i class="fa-regular fa-clock"></i> Durasi 08:30</span>
+              </div>
+            </div>
+
+            <!-- Video Card 4 -->
+            <div class="video-carousel-card">
+              <div class="video-thumb-container">
+                <svg class="video-thumb-img-new" viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="200" height="120" fill="#122620"/>
+                  <ellipse cx="100" cy="60" rx="30" ry="15" fill="#1e3a2b"/>
+                </svg>
+                <div class="video-play-center-btn">
+                  <i class="fa-solid fa-play"></i>
+                </div>
+              </div>
+              <div class="video-carousel-info">
+                <h4 class="video-carousel-title">Tanggapan Masyarakat Mengenai Kepemimpinan Baru PKB</h4>
+                <span class="video-carousel-meta"><i class="fa-regular fa-clock"></i> Durasi 05:15</span>
+              </div>
+            </div>
+
+            <!-- Video Card 5 -->
+            <div class="video-carousel-card">
+              <div class="video-thumb-container">
+                <svg class="video-thumb-img-new" viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="200" height="120" fill="#2d0b22"/>
+                  <polygon points="100,20 130,90 70,90" fill="#4a153b"/>
+                </svg>
+                <div class="video-play-center-btn">
+                  <i class="fa-solid fa-play"></i>
+                </div>
+              </div>
+              <div class="video-carousel-info">
+                <h4 class="video-carousel-title">Analisis Politik Sidoarjo Menjelang Kontestasi Pilkada 2026</h4>
+                <span class="video-carousel-meta"><i class="fa-regular fa-clock"></i> Durasi 10:20</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Seksi Ekonomi & Bisnis + Sidebar -->
+    <div class="container">
+      <div class="content-grid">
+        
+        <!-- Kolom Kiri: Ekonomi & Bisnis (70%) -->
+        <div class="content-left" id="ekonomi-section">
+          <div class="section-header">
+            <h2 class="section-title">Ekonomi & Bisnis</h2>
+            <a href="#" class="section-link">Indeks Ekonomi <i class="fa-solid fa-chevron-right"></i></a>
+          </div>
+          
+          <div class="ekonomi-grid">
+            <!-- Item 1 -->
+            <article class="ekonomi-item">
+              <div class="ekonomi-img-wrapper">
+                <svg class="ekonomi-img" viewBox="0 0 180 120" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="180" height="120" fill="#0F172A"/>
+                  <!-- Graph -->
+                  <line x1="20" y1="100" x2="60" y2="70" stroke="#10B981" stroke-width="3"/>
+                  <line x1="60" y1="70" x2="100" y2="80" stroke="#10B981" stroke-width="3"/>
+                  <line x1="100" y1="80" x2="160" y2="30" stroke="#10B981" stroke-width="4"/>
+                  <circle cx="160" cy="30" r="5" fill="#10B981"/>
+                </svg>
+              </div>
+              <div class="ekonomi-content">
+                <div>
+                  <h3 class="ekonomi-title">
+                    <a href="#">Nilai Tukar Rupiah Terus Menguat Terhadap Dolar AS Sentuh Rp15.200</a>
+                  </h3>
+                  <p class="ekonomi-snippet">
+                    Penguatan nilai tukar rupiah didorong oleh masuknya aliran modal asing ke pasar keuangan domestik serta sentimen positif pelaku pasar terhadap stabilitas makroekonomi nasional.
+                  </p>
+                </div>
+                <div class="ekonomi-meta">
+                  <span>2 Jam Lalu | Ekonomi Makro</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 2 -->
+            <article class="ekonomi-item">
+              <div class="ekonomi-img-wrapper">
+                <svg class="ekonomi-img" viewBox="0 0 180 120" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="180" height="120" fill="#1E293B"/>
+                  <rect x="40" y="30" width="100" height="60" rx="3" fill="#D32F2F" opacity="0.3"/>
+                  <circle cx="90" cy="60" r="15" fill="#EF4444"/>
+                </svg>
+              </div>
+              <div class="ekonomi-content">
+                <div>
+                  <h3 class="ekonomi-title">
+                    <a href="#">Sektor UMKM Sidoarjo Mengalami Kenaikan Omzet Signifikan Pasca Kemudahan Izin Usaha</a>
+                  </h3>
+                  <p class="ekonomi-snippet">
+                    Dinas Koperasi dan UMKM Kabupaten Sidoarjo mencatat pertumbuhan produktivitas usaha mikro mencapai 15 persen berkat penyederhanaan izin usaha dan insentif modal kerja.
+                  </p>
+                </div>
+                <div class="ekonomi-meta">
+                  <span>5 Jam Lalu | UMKM</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 3 -->
+            <article class="ekonomi-item">
+              <div class="ekonomi-img-wrapper">
+                <svg class="ekonomi-img" viewBox="0 0 180 120" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="180" height="120" fill="#334155"/>
+                  <polygon points="90,20 140,100 40,100" fill="#EAB308" opacity="0.8"/>
+                </svg>
+              </div>
+              <div class="ekonomi-content">
+                <div>
+                  <h3 class="ekonomi-title">
+                    <a href="#">Pemerintah Kabupaten Sidoarjo Gelar Pameran Produk Kreatif Unggulan Ekspor</a>
+                  </h3>
+                  <p class="ekonomi-snippet">
+                    Pameran ini bertujuan untuk memperkenalkan produk-produk kerajinan lokal ke pasar internasional. Beberapa perwakilan negara sahabat turut diundang dalam acara pembukaan.
+                  </p>
+                </div>
+                <div class="ekonomi-meta">
+                  <span>8 Jam Lalu | Perdagangan</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 4 -->
+            <article class="ekonomi-item">
+              <div class="ekonomi-img-wrapper">
+                <svg class="ekonomi-img" viewBox="0 0 180 120" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="180" height="120" fill="#1e1b4b"/>
+                  <line x1="30" y1="30" x2="150" y2="90" stroke="#EF4444" stroke-width="4"/>
+                  <line x1="30" y1="90" x2="150" y2="30" stroke="#EF4444" stroke-width="4"/>
+                </svg>
+              </div>
+              <div class="ekonomi-content">
+                <div>
+                  <h3 class="ekonomi-title">
+                    <a href="#">Suku Bunga KPR Naik, Begini Strategi Developer Menarik Minat Konsumen</a>
+                  </h3>
+                  <p class="ekonomi-snippet">
+                    Menghadapi tren kenaikan suku bunga perbankan, sejumlah pengembang properti menawarkan program angsuran langsung ke developer serta subsidi bunga untuk tahun pertama.
+                  </p>
+                </div>
+                <div class="ekonomi-meta">
+                  <span>12 Jam Lalu | Properti</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Kolom Kanan: Sidebar (30%) -->
+        <aside class="sidebar-wrapper">
+          <div class="sidebar-sticky">
+            
+            <!-- Terpopuler -->
+            <div class="sidebar-widget" id="popular-widget">
+              <div class="section-header">
+                <h2 class="section-title">Terpopuler</h2>
+              </div>
+              <ul class="popular-list">
+                <li class="popular-item">
+                  <span class="popular-number">01</span>
+                  <div class="popular-content">
+                    <h4 class="popular-title">
+                      <a href="#">Viral! Detik-detik Aksi Polantas Selamatkan Balita Hanyut Saat Banjir Bandang</a>
+                    </h4>
+                  </div>
+                </li>
+                <li class="popular-item">
+                  <span class="popular-number">02</span>
+                  <div class="popular-content">
+                    <h4 class="popular-title">
+                      <a href="#">Harga Logam Mulia Meroket Tajam Tembus Rekor Tertinggi Sepanjang Sejarah</a>
+                    </h4>
+                  </div>
+                </li>
+                <li class="popular-item">
+                  <span class="popular-number">03</span>
+                  <div class="popular-content">
+                    <h4 class="popular-title">
+                      <a href="#">Jadwal Lengkap Putaran Final Kualifikasi Piala Dunia Zona Asia Minggu Ini</a>
+                    </h4>
+                  </div>
+                </li>
+                <li class="popular-item">
+                  <span class="popular-number">04</span>
+                  <div class="popular-content">
+                    <h4 class="popular-title">
+                      <a href="#">Panduan Kesehatan: Mengatasi Gejala Varian Flu Singapura Pada Anak</a>
+                    </h4>
+                  </div>
+                </li>
+                <li class="popular-item">
+                  <span class="popular-number">05</span>
+                  <div class="popular-content">
+                    <h4 class="popular-title">
+                      <a href="#">Berburu Kuliner Legendaris Khas Keraton Yogyakarta yang Wajib Dicoba</a>
+                    </h4>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Ad Space 300x250 -->
+            <div class="sidebar-widget ad-square-widget">
+              <div class="ad-placeholder-sq">
+                <span class="ad-text" style="color: rgba(255,255,255,0.65)">POJOKTV AD NETWORK</span>
+                <span class="ad-size">Square Banner 300 x 250</span>
+              </div>
+            </div>
+
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- 6. Footer (Gelap) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Kolom 1: Logo & Tentang -->
+        <div class="footer-col">
+          <div class="footer-about-logo">
+            PojokTV<span>.com</span>
+          </div>
+          <p class="footer-about-text">
+            PojokTV.com adalah bagian dari jaringan televisi berita digital nasional terkemuka yang berdedikasi menghadirkan jurnalisme berwibawa, independen, tajam, dan tercepat dari seluruh penjuru nusantara.
+          </p>
+          <div class="social-icons" style="margin-top: 0.5rem;">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+        
+        <!-- Kolom 2: Peta Situs/Kategori -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Kategori</h4>
+          <div class="footer-links">
+            <a href="index.html">Berita Utama</a>
+            <a href="#kriminal-section">Kriminal</a>
+            <a href="#">Politik</a>
+            <a href="#">Dunia</a>
+            <a href="#">Otomotif</a>
+            <a href="#video-section">Pojok Video</a>
+          </div>
+        </div>
+        
+        <!-- Kolom 3: Redaksi & Kontak -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Hubungi Kami</h4>
+          <div class="footer-links">
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Gedung Pojok Media Utama Lantai 5, Kav. 12-14, Jl. Jenderal Sudirman, Jakarta Selatan, 12190</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-phone"></i>
+              <span>(021) 555-8989</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-envelope"></i>
+              <span>redaksi@pojoktv.com</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Kolom 4: Newsletter -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Langganan</h4>
+          <p class="footer-about-text" style="color: #94A3B8;">
+            Dapatkan rangkuman berita terpopuler harian langsung di kotak masuk email Anda secara gratis.
+          </p>
+          <form class="newsletter-form" id="newsletter-subscription" onsubmit="event.preventDefault();">
+            <input type="email" class="newsletter-input" id="newsletter-email" placeholder="Alamat Email Anda" required>
+            <button type="submit" class="newsletter-btn" id="newsletter-submit-btn">Berlangganan</button>
+            <span class="newsletter-feedback" id="newsletter-msg">Terima kasih! Anda berhasil terdaftar.</span>
+          </form>
+        </div>
+      </div>
+      
+      <!-- Footer Paling Bawah -->
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          &copy; 2026 pojoktv.com. Jaringan Berita Nasional Terpercaya. Hak Cipta Dilindungi Undang-Undang.
+        </div>
+        <div class="footer-bottom-links">
+          <a href="#">Tentang Kami</a>
+          <a href="#">Pedoman Media Siber</a>
+          <a href="#">Kebijakan Privasi</a>
+          <a href="#">Ketentuan Layanan</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Logic Script -->
+  <script src="app.js"></script>
+</body>
+</html>
